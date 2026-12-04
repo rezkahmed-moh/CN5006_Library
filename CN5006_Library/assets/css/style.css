@@ -1,0 +1,103 @@
+/* Βασικα στυλ (mobile-first) */
+body {
+font-family: system-ui, sans-serif;
+}
+
+.section {
+    padding: 1rem;
+}
+
+/* οι πινακες κάνουν scroll οριζοντια σε μικρες οθόνες */
+.table-container {
+overflow-x: auto;
+}
+
+.button {
+    margin: 0.2rem 0;
+}
+
+/* Χρωματα του θέματος (βιβλιοθηκη) */
+:root {
+    --navy: #1d3557;
+--gold: #e9b44c;
+    --cream: #f7f3ea;
+--text: #2b2d42;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--text);
+}
+
+/* Τίτλοι */
+.title {
+color: var(--navy);
+    border-bottom: 4px solid var(--gold);
+    padding-bottom: 0.5rem;
+display: inline-block;
+}
+
+.subtitle {
+    color: var(--navy);
+font-weight: 600;
+    margin-top: 1.5rem;
+}
+
+/* Πίνακες */
+.table {
+    border-radius: 8px;
+overflow: hidden;
+    box-shadow: 0 2px 8px rgba(29, 53, 87, 0.15);
+}
+
+.table thead th {
+background-color: var(--navy);
+    color: white;
+}
+
+.table.is-striped tbody tr:nth-child(even) {
+    background-color: #efe8d6;
+}
+
+/* Κουμπια */
+.button.is-warning {
+background-color: var(--gold);
+    color: var(--navy);
+    font-weight: 600;
+}
+
+.button.is-warning:hover {
+    background-color: #d9a23a;
+}
+
+/* Φορμες */
+.box {
+border-top: 4px solid var(--gold);
+    box-shadow: 0 2px 8px rgba(29, 53, 87, 0.15);
+}
+
+.label {
+    color: var(--navy);
+}
+
+/* Tablet: οθόνες από 768px και πάνω */
+@media screen and (min-width: 768px) {
+.section {
+        padding: 2rem;
+    }
+
+    .button {
+    margin: 0;
+    }
+}
+
+/* Desktop: οθόνες από 1024px και πάνω */
+@media screen and (min-width: 1024px) {
+    .section {
+    padding: 3rem 1.5rem;
+    }
+
+.table {
+        font-size: 1rem;
+    }
+}
